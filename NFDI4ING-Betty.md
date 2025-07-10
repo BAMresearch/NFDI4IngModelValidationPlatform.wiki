@@ -1,5 +1,7 @@
 Minutes and task from the meetings
 ## 2025-07-10
+* [OpenFOAM Benchmark Case](https://www.openfoam.com/documentation/guides/latest/doc/verification-validation-rotating-cylinders-2d.html)
+* [SmartSim Orchestrator Software](https://github.com/CrayLabs/SmartSim) - similar to NextFlow?
 * [nextflow workflow](https://github.com/BAMresearch/NFDI4IngModelValidationPlatform/tree/10-creation-of-nextflow-workflow) implemented
 * goal is to use the workflow ROCrate discussed [here](https://www.researchobject.org/workflow-run-crate/)
 * meeting with MARDI, their plan is to describe the model (plate with a hole) in the MathModDB or MathAlgoDB such that we can reference that
