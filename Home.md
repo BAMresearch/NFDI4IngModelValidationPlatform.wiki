@@ -1,5 +1,2 @@
-# Welcome to the NFDI4IngModelValidationPlatform wiki!
-Let's test that
-
-
-## Heading 2
+Minutes and task from the meetings
+## 2025-07-10
