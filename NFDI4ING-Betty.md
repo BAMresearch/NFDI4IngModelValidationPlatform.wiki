@@ -14,3 +14,5 @@ BAM
 * integration of the [plugin](https://github.com/nextflow-io/nf-prov) for provenance tracking
 * updating the documentation  
 
+## 2025-06-12
+* snakemake branch for WorkflowROCrate  is [here](https://github.com/UoMResearchIT/ro-crate_snakemake_tooling/tree/feat/process-rocrate) with the corresponding [issue](https://github.com/UoMResearchIT/ro-crate_snakemake_tooling/issues/1#issuecomment-2966078833)
