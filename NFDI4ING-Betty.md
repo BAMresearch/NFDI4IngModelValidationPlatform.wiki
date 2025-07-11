@@ -8,7 +8,6 @@ Minutes and task from the meetings
 * [another collection of workflow also based on the RO-Crate](https://wfcommons.org/) discussed [here](https://www.nature.com/articles/s41597-025-04786-3)
 * [„analyzer”](https://docs.wfcommons.org/en/latest/analyzing_instances.html) for converting the log of different wf system (i.e. nextflow) to the standardized workflow format
 * implementation of [snakemake plugin](https://github.com/M-Jafarkhani/snakemake-report-plugin-metadata4ing) based on the [metadata4ing ontology](https://nfdi4ing.pages.rwth-aachen.de/metadata4ing/metadata4ing/)
-* plan for continuing the activities within the funding phase?
 
 next steps
 BAM
