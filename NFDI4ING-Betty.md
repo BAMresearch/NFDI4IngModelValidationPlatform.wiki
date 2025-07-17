@@ -11,6 +11,7 @@ Minutes and task from the meetings
 * [ProvStor](https://github.com/crs4/provenance-storage) For querying many RO-Crates
 * Loads RO-Crate JSON-LD into Fuseki Triple store (for SPARQL), and the ZIP of RO-Crate into MinIO/S3
 * https://elixir-europe.org/services/openebench may also be of interest for benchmarking
+* dashboard over RO-Crates using [Sampo-UI](https://seco.cs.aalto.fi/tools/sampo-ui/)
 
 ## 2025-07-10
 * [OpenFOAM Benchmark Case](https://www.openfoam.com/documentation/guides/latest/doc/verification-validation-rotating-cylinders-2d.html)
