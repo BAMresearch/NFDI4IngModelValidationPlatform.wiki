@@ -10,9 +10,7 @@ Minutes and task from the meetings
 * https://github.com/BioDT/pydidit
 * [ProvStor](https://github.com/crs4/provenance-storage) For querying many RO-Crates
 * Loads RO-Crate JSON-LD into Fuseki Triple store (for SPARQL), and the ZIP of RO-Crate into MinIO/S3
-
-
-https://elixir-europe.org/services/openebench may also be of interest for benchmarking
+* https://elixir-europe.org/services/openebench may also be of interest for benchmarking
 
 ## 2025-07-10
 * [OpenFOAM Benchmark Case](https://www.openfoam.com/documentation/guides/latest/doc/verification-validation-rotating-cylinders-2d.html)
