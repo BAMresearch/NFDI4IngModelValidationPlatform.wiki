@@ -7,6 +7,12 @@ Minutes and task from the meetings
   * [zenodo](https://zenodo.org/), option to [register a doi on a git repo](https://help.zenodo.org/docs/github/enable-repository/)
   * [radar](https://www.radar-service.eu/radar/de/home)
   * [darus](https://www.izus.uni-stuttgart.de/fokus/darus/), python interfaces e.g. [here](https://guides.dataverse.org/en/latest/api/client-libraries.html#python)
+* https://github.com/BioDT/pydidit
+* [ProvStor](https://github.com/crs4/provenance-storage) For querying many RO-Crates
+* Loads RO-Crate JSON-LD into Fuseki Triple store (for SPARQL), and the ZIP of RO-Crate into MinIO/S3
+
+
+https://elixir-europe.org/services/openebench may also be of interest for benchmarking
 
 ## 2025-07-10
 * [OpenFOAM Benchmark Case](https://www.openfoam.com/documentation/guides/latest/doc/verification-validation-rotating-cylinders-2d.html)
