@@ -4,7 +4,7 @@ Minutes and task from the meetings
 * versioning of data in a doi might allow to only use the latest results and invalidate old ones
 * additional metadata field could be introduced to define the maturity level (e.g. benchmarks creation/development updating-version final
 * options for the repository
-  * zenodo
+  * [zenodo](https://zenodo.org/), option to [register a doi on a git repo](https://help.zenodo.org/docs/github/enable-repository/)
   * [radar](https://www.radar-service.eu/radar/de/home)
   * [darus](https://www.izus.uni-stuttgart.de/fokus/darus/), python interfaces e.g. [here](https://guides.dataverse.org/en/latest/api/client-libraries.html#python)
 
