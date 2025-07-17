@@ -1,4 +1,13 @@
 Minutes and task from the meetings
+## next
+* [datacite](https://datacite.readthedocs.io/en/latest/) as an api from jupyter to download research object
+* versioning of data in a doi might allow to only use the latest results and invalidate old ones
+* additional metadata field could be introduced to define the maturity level (e.g. benchmarks creation/development updating-version final
+* options for the repository
+  * zenodo
+  * [radar](https://www.radar-service.eu/radar/de/home)
+  * [darus](https://www.izus.uni-stuttgart.de/fokus/darus/), python interfaces e.g. [here](https://guides.dataverse.org/en/latest/api/client-libraries.html#python)
+
 ## 2025-07-10
 * [OpenFOAM Benchmark Case](https://www.openfoam.com/documentation/guides/latest/doc/verification-validation-rotating-cylinders-2d.html)
 * [SmartSim Orchestrator Software](https://github.com/CrayLabs/SmartSim) - similar to NextFlow?
