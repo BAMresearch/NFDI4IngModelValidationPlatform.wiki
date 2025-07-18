@@ -1,7 +1,7 @@
 Minutes and task from the meetings
 ## next
-* [datacite](https://datacite.readthedocs.io/en/latest/) as an api from jupyter to download research object
-* versioning of data in a doi might allow to only use the latest results and invalidate old ones
+* [datacite](https://datacite.readthedocs.io/en/latest/) has an api from jupyter to download research object
+* versioning of data in a doi might allow to only use the latest results and invalidate old ones, but there is the alternative to use a handle rather than a permanent DOI (then datacite does not work, since it requires a DOI, a handle registration is then related to the actual repository used such as radar and darus)
 * additional metadata field could be introduced to define the maturity level (e.g. benchmarks creation/development updating-version final
 * options for the repository
   * [zenodo](https://zenodo.org/), option to [register a doi on a git repo](https://help.zenodo.org/docs/github/enable-repository/)
