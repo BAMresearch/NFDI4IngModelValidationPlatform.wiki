@@ -1,4 +1,7 @@
 # Minutes and task from the meetings
+2025-08-13
+* Mahdi checks the github actions for his snakemake implementation [in the nextflow branch](https://github.com/BAMresearch/NFDI4IngModelValidationPlatform/blob/creation-of-nextflow-workflow/environment_benchmarks.yml)
+
 
 # Links
 * publish data at [data.nfdi4ing.de](data.nfdi4ing.de) oder [https://www.re3data.org](https://www.re3data.org)
