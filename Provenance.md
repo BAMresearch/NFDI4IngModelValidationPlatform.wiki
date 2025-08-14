@@ -8,5 +8,6 @@
 * [https://zenodo.org/records/13384262](https://zenodo.org/records/13384262)
 * [https://zenodo.org/records/11236871](https://zenodo.org/records/11236871)
 * [https://github.com/StroemPhi/dcat-4C-ap](https://github.com/StroemPhi/dcat-4C-ap)
-* [RO hub provides search functionality for ROCrates](https://www.rohub.org/explore?page=1&page_size=9&ordering=-created&activetab=ro)
-* [and even a sparql endpoint](https://www.rohub.org/portal/sparql)
+* [RO hub](https://www.rohub.org/explore?page=1&page_size=9&ordering=-created&activetab=ro) provides search functionality for ROCrates
+* and even a [sparql endpoint](https://www.rohub.org/portal/sparql)
+
