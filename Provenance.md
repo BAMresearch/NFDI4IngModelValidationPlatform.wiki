@@ -10,4 +10,5 @@
 * [https://github.com/StroemPhi/dcat-4C-ap](https://github.com/StroemPhi/dcat-4C-ap)
 * [RO hub](https://www.rohub.org/explore?page=1&page_size=9&ordering=-created&activetab=ro) provides search functionality for ROCrates
 * and even a [sparql endpoint](https://www.rohub.org/portal/sparql)
+* How to add additional terms to the ROCrate is discussed [here](https://www.researchobject.org/ro-crate/specification/1.2/appendix/jsonld.html#adding-new-or-ad-hoc-vocabulary-terms)
 
