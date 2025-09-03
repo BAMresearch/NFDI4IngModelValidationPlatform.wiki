@@ -12,9 +12,10 @@
   * and even a [sparql endpoint](https://www.rohub.org/portal/sparql), currently not publicly available but could be done
   * ROHub allows to enrich and add any annotation to the RO. You can use any standard vocabulary or a custom vocabulary to provide such annotations, i.e., what properties you will use to provide the values like ex:benchmarkType, ex:benchmarkDomain, etc. 
   * How to add additional terms to the ROCrate is discussed [here](https://www.researchobject.org/ro-crate/specification/1.2/appendix/jsonld.html#adding-new-or-ad-hoc-vocabulary-terms)
+  * maybe even include all the provenance information into a single ROCrate (rather than having a provenance.jsonld and a ro-crate-metadata.json
   * ROHub exposes a [Restful API](https://api.rohub.org/api/) ([swagger](https://api.rohub.org/api/swagger/)) – recommended for service integration
   * ROHub also provides python library (recommended for working with ROs). Please check [tutorials](https://reliance-eosc.github.io/ROHUB-API_documentation/html/tutorials.html)
-  * ROCrates offer the option of providing links to external ressources via an embedded URL, so data could also be stored somewere else and then only linked in the ROCrate
+  * ROCrates offer the option of providing links to external resources via an embedded URL, so data could also be stored somewhere else and then only linked in the ROCrate
   * they provide a [development environment for testing](https://rohub2020-rohub.apps.paas-dev.psnc.pl/) 
 
 
