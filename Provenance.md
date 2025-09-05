@@ -18,5 +18,6 @@
   * ROCrates offer the option of providing links to external resources via an embedded URL, so data could also be stored somewhere else and then only linked in the ROCrate
   * they provide a [development environment for testing](https://rohub2020-rohub.apps.paas-dev.psnc.pl/) 
 * [MathML](https://www.w3.org/TR/mathml4/) is a standard for writing math equations, there is support from sympi to export that, but there is also a [sbmlmath](https://pypi.org/project/sbmlmath/) for doing the conversion in both directions  
+* [SPARQL queries for workflow crates](https://www.researchobject.org/workflow-run-crate/requirements.html)
 
 
