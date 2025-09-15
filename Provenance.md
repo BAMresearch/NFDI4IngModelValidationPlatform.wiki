@@ -1,4 +1,13 @@
 # Minutes and task from the meetings
+2025-09-16
+* version numbers of dependencies and internet connection required?
+* referencing of software (versions)
+* howto link the benchmark (type) and the software/version (given as input to the workflow) to the processes?
+* units
+* parameter extraction script (based on file names?)
+* snakemake/nextflow follow both approaches in parallel? Discuss similarities between nextflow-prov and snakemake meta4ing plugins
+
+
 2025-08-13
 * Mahdi checks the github actions for his snakemake implementation [in the nextflow branch](https://github.com/BAMresearch/NFDI4IngModelValidationPlatform/blob/creation-of-nextflow-workflow/environment_benchmarks.yml)
 
