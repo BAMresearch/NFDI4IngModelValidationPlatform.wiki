@@ -8,6 +8,7 @@
 * some vendors provide results with different "options", how do we handle that in the setup e.g. in the abaqus old [verification manual](https://classes.engineering.wustl.edu/2009/spring/mase5513/abaqus/docs/v6.6/books/ver/default.htm)
 * can we get pdfs of the verification manuals of commercial tools, e.g. via NAFEMS?
 * snakemake/nextflow follow both approaches in parallel? Discuss similarities between nextflow-prov and snakemake meta4ing plugins
+* structure of ROCrate wrong (file references not relative to ro-create-metadata.json)
 
 
 2025-08-13
