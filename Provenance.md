@@ -2,6 +2,8 @@
 2025-09-16
 * version numbers of dependencies and internet connection required?
 * referencing of software (versions)
+   * https://bioschemas.org/profiles/ComputationalTool/1.0-RELEASE
+   * https://docs.softwareheritage.org/devel/swh-model/persistent-identifiers.html
 * howto link the benchmark (type) and the software/version (given as input to the workflow) to the processes?
 * units
 * parameter extraction script (based on file names?)
