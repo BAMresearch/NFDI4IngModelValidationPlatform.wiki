@@ -1,6 +1,7 @@
 # Minutes and task from the meetings
 2025-09-29
-* version numbers of dependencies and internet connection required?
+* what is our dependency on an internet connection when running the script - dependency to external services?
+* version numbers of dependencies 
 * referencing of software (versions)
    * https://bioschemas.org/profiles/ComputationalTool/1.0-RELEASE
    * https://docs.softwareheritage.org/devel/swh-model/persistent-identifiers.html
