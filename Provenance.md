@@ -6,7 +6,7 @@
    * https://docs.softwareheritage.org/devel/swh-model/persistent-identifiers.html
    * https://www.wikidata.org/wiki/Q14930378
    * https://obofoundry.org/ontology/swo.html
-* howto link the benchmark (type) and the software/version (given as input to the workflow) to the processes?
+* howto link the benchmark (type) and the software/version (given as input to the workflow) to the processes - the current SPARQL query is not taking this into account?
 * units
 * parameter extraction script (based on file names?)
 * some vendors provide results with different "options", how do we handle that in the setup e.g. in the abaqus old [verification manual](https://classes.engineering.wustl.edu/2009/spring/mase5513/abaqus/docs/v6.6/books/ver/default.htm)
