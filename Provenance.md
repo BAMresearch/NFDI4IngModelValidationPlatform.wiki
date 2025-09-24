@@ -1,5 +1,5 @@
 # Minutes and task from the meetings
-2025-09-16
+2025-09-29
 * version numbers of dependencies and internet connection required?
 * referencing of software (versions)
    * https://bioschemas.org/profiles/ComputationalTool/1.0-RELEASE
