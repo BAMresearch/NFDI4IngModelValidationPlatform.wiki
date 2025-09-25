@@ -15,6 +15,7 @@
 * snakemake/nextflow follow both approaches in parallel? Discuss similarities between nextflow-prov and snakemake meta4ing plugins
 * structure of ROCrate wrong (file references not relative to ro-create-metadata.json)
 * ROHub (testing)
+* there is  [nextflow lineage in 25.04](https://nextflow.io/docs/latest/tutorials/data-lineage.html)
 
 
 2025-08-13
