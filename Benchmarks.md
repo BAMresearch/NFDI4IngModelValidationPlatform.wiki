@@ -4,3 +4,4 @@
    * [Background to Material Non-Linear Benchmarks](https://www.nafems.org/publications/resource_center/r0049/)
    * [Selected Benchmarks for Material Non-linearity - Volume 1](https://www.nafems.org/publications/resource_center/r0026/)
    * [Selected Benchmarks for Material Non-linearity - Volume 2](https://www.nafems.org/publications/resource_center/r0030/)
+* [Soildmodels](https://soilmodels.com/constmodels/)
