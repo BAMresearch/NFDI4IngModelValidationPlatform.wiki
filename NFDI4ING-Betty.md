@@ -5,6 +5,7 @@
 * additional benchmarks (validation, interactions with Alex)
 * Interface for user groups (result consumer, tool developer, benchmark developer) - python package for result and tool developer?)
 * Community outreach
+* parameter mapping https://www.researchobject.org/workflow-run-crate/cwl_param_mapping
 
 Minutes and task from the meetings
 ## 2025-11-06
