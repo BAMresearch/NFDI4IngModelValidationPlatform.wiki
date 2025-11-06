@@ -8,6 +8,8 @@
 
 Minutes and task from the meetings
 ## 2025-11-06
+* General
+  * sharepoint
 * Divyansh
   * adding software tool with version number (input files), 
   * discussion on howto reference the software tool with a URI
