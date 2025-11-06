@@ -9,24 +9,24 @@
 Minutes and task from the meetings
 ## 2025-11-06
 * Divyansh
-* * adding software tool with version number (input files), 
-* * discussion on howto reference the software tool with a URI
-* * add reference to the MathmodDB
-* * Documentation of howto add a benchmark
+  * adding software tool with version number (input files), 
+  * discussion on howto reference the software tool with a URI
+  * add reference to the MathmodDB
+  * Documentation of howto add a benchmark
 * Philipp
-* * Julia implementation of plate with a hole (either nextflow, or snakemake, or both)
+  * Julia implementation of plate with a hole (either nextflow, or snakemake, or both)
 * Bernd
-* * Integration of jupyter notebook with Markdown to couple documentation and execution of notebooks 
-* * Benchmark implementation of rotating cylinders
-* * Documentation of howto add a benchmark (together with Divynash)
+  * Integration of jupyter notebook with Markdown to couple documentation and execution of notebooks 
+  * Benchmark implementation of rotating cylinders
+  * Documentation of howto add a benchmark (together with Divynash)
 * Mahdi
-* * Comparison of concepts in snakemake and nextflow provenance
-* * ROhub uploading/downloading
-* * provenance information in named graph only?
+  * Comparison of concepts in snakemake and nextflow provenance
+  * ROhub uploading/downloading
+  * provenance information in named graph only?
 * All
-* * Test concept (what should we test, on what level of detail, what is the requirement on external APIs (such as ROhub, jupyterhub)
-* * what is the interface to users (result users, tool developer, benchmark developer) - python package
-* * one tool/benchmark per ROCrate
+  * Test concept (what should we test, on what level of detail, what is the requirement on external APIs (such as ROhub, jupyterhub)
+  * what is the interface to users (result users, tool developer, benchmark developer) - python package
+  * one tool/benchmark per ROCrate
 
 
 ## next 2025-10-07
