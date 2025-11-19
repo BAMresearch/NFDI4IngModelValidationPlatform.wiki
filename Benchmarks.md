@@ -7,3 +7,4 @@
 * [Soilmodels](https://soilmodels.com/constmodels/)
 * [The CFD Benchmarking Project](https://wwwold.mathematik.tu-dortmund.de/~featflow/en/benchmarks/cfdbenchmarking.html)
 * [Evadat.com Benchmark für verschiedene Softwaretools, in particular Sofistik](evadat.com)
+* [Paper on benchmarking of research software](https://preprints.inggrid.org/repository/view/55/)
