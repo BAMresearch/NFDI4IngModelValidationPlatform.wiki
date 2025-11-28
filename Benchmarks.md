@@ -8,3 +8,4 @@
 * [The CFD Benchmarking Project](https://wwwold.mathematik.tu-dortmund.de/~featflow/en/benchmarks/cfdbenchmarking.html)
 * [Evadat.com Benchmark für verschiedene Softwaretools, in particular Sofistik](evadat.com)
 * [Paper on benchmarking of research software](https://preprints.inggrid.org/repository/view/55/)
+* [tool agnostic description of statistical inference models](https://github.com/hep-statistics-serialization-standard/hep-statistics-serialization-standard?tab=readme-ov-file)
