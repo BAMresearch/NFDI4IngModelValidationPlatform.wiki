@@ -11,3 +11,4 @@
 * [tool agnostic description of statistical inference models](https://github.com/hep-statistics-serialization-standard/hep-statistics-serialization-standard?tab=readme-ov-file) and [the github page of the project](https://democratizingmodels.github.io/index.html)
 * [Benchmarks in ORKG](https://orkg.org/benchmarks)
 * [Protocols](https://www.protocols.io)
+* [min.io for storage of ROCrates artefacts](https://www.min.io)
