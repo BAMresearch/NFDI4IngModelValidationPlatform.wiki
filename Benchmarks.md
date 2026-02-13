@@ -12,3 +12,4 @@
 * [Benchmarks in ORKG](https://orkg.org/benchmarks)
 * [Protocols](https://www.protocols.io)
 * [min.io for storage of ROCrates artefacts](https://www.min.io)
+* [frx challenges, platform for benchmarks](https://2i2c.org/frx-challenges/frx)
