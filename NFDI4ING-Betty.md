@@ -1,4 +1,7 @@
+
+* [ROCrate for ELN export (openBIS)](https://researchobjectschema.github.io/ro-crate-schema-web/)
 * https://github.com/trungleduc/jupyterview
+
 
 ## next 2025-11-06
 * Testing
