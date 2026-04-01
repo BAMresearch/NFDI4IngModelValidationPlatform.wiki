@@ -14,3 +14,4 @@
 * [fenics - comsol benchmark also with analytical solution](https://iopscience.iop.org/article/10.1088/1361-6595/acc54b)
 * [min.io for storage of ROCrates artefacts](https://www.min.io)
 * [frx challenges, platform for benchmarks](https://2i2c.org/frx-challenges/frx)
+* [LDPM comparison](https://onlinelibrary.wiley.com/doi/10.1002/nag.70286)
