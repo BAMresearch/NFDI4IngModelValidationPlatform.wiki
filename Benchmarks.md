@@ -16,3 +16,4 @@
 * [frx challenges, platform for benchmarks](https://2i2c.org/frx-challenges/frx)
 * [LDPM comparison](https://onlinelibrary.wiley.com/doi/10.1002/nag.70286)
 * [benchmark database](https://docs.google.com/spreadsheets/d/14Jw53jfh8feWebIPENcTiRlDTbLSabaO/edit?gid=6319477#gid=6319477)
+* [CDPM2 by Grassl](https://github.com/githubgrasp/oofem-examples)
