@@ -11,6 +11,8 @@
 * [tool agnostic description of statistical inference models](https://github.com/hep-statistics-serialization-standard/hep-statistics-serialization-standard?tab=readme-ov-file) and [the github page of the project](https://democratizingmodels.github.io/index.html)
 * [Benchmarks in ORKG](https://orkg.org/benchmarks)
 * [Protocols](https://www.protocols.io)
+* [PDEBench, numerial solutions for PDE based ML such as PINNs](https://github.com/pdebench/PDEBench/tree/main/pdebench/models)
+
 * [fenics - comsol benchmark also with analytical solution](https://iopscience.iop.org/article/10.1088/1361-6595/acc54b)
 * [min.io for storage of ROCrates artefacts](https://www.min.io)
 * [frx challenges, platform for benchmarks](https://2i2c.org/frx-challenges/frx)
