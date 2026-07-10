@@ -18,3 +18,4 @@
 * [benchmark database](https://docs.google.com/spreadsheets/d/14Jw53jfh8feWebIPENcTiRlDTbLSabaO/edit?gid=6319477#gid=6319477)
 * [CDPM2 by Grassl](https://github.com/githubgrasp/oofem-examples)
 * [PDEBench, numerial solutions for PDE based ML such as PINNs](https://github.com/pdebench/PDEBench/tree/main/pdebench/models)
+* [Working with ontologies by Thomas Hanke](https://github.com/ThHanke/ontosphere)
