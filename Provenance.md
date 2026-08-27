@@ -43,5 +43,6 @@
 * [SPARQL queries for workflow crates](https://www.researchobject.org/workflow-run-crate/requirements.html)
 * [ROCrate validator](https://pypi.org/project/roc-validator/)
 * [EuroCode Core ontology](https://www.sciencedirect.com/science/article/pii/S1474034625011115?via%3Dihub)
+* [AAS simulation methods](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Provision%20of%20Simulation%20Models)
 
 
