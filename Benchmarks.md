@@ -21,3 +21,5 @@
 * [Working with ontologies by Thomas Hanke](https://github.com/ThHanke/ontosphere)
 * [Knowledgegraph builder](https://thhanke.github.io/ontosphere/?rdfUrl=https://raw.githubusercontent.com/ThHanke/ontosphere/refs/heads/main/public/reasoning-demo.ttl#reasoning-demo)
 * [DFG Digitaler Wandel, RSE, KI, Digital twins](https://zenodo.org/records/22302945)
+* [Review of code and solution verification procedures
+for computational simulation](https://www.sciencedirect.com/science/article/pii/S0021999104004619)
