@@ -23,3 +23,4 @@
 * [DFG Digitaler Wandel, RSE, KI, Digital twins](https://zenodo.org/records/22302945)
 * [Review of code and solution verification procedures
 for computational simulation](https://www.sciencedirect.com/science/article/pii/S0021999104004619)
+* [Benchmarks AM from NIST](https://www.nist.gov/ambench/direct-am-bench-data-links-and-referencing-guidance)
